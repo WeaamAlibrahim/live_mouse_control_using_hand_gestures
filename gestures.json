@@ -1,0 +1,82 @@
+{
+  "gestures": [
+    {
+      "id": "move_mouse",
+      "name": "Move Mouse",
+      "builtin": true,
+      "conditions": {
+        "thumb_close": true,
+        "index_up": true,
+        "middle_up": false,
+        "ring_up": false,
+        "pinky_up": false
+      },
+      "command": "move_mouse"
+    },
+    {
+      "id": "left_click",
+      "name": "Left Click",
+      "builtin": true,
+      "conditions": {
+        "thumb_close": false,
+        "index_up": false,
+        "middle_up": true,
+        "ring_up": false,
+        "pinky_up": false
+      },
+      "command": "left_click"
+    },
+    {
+      "id": "right_click",
+      "name": "Right Click",
+      "builtin": true,
+      "conditions": {
+        "thumb_close": false,
+        "index_up": true,
+        "middle_up": false,
+        "ring_up": null,
+        "pinky_up": false
+      },
+      "command": "right_click"
+    },
+    {
+      "id": "double_click",
+      "name": "Double Click",
+      "builtin": true,
+      "conditions": {
+        "thumb_close": true,
+        "index_up": true,
+        "middle_up": false,
+        "ring_up": false,
+        "pinky_up": false
+      },
+      "command": "double_click"
+    },
+    {
+      "id": "screenshot",
+      "name": "Screenshot",
+      "builtin": true,
+      "conditions": {
+        "thumb_close": true,
+        "index_up": false,
+        "middle_up": false,
+        "ring_up": null,
+        "pinky_up": false
+      },
+      "command": "screenshot"
+    },
+    {
+      "id": "custom_6c2d956f",
+      "name": "vol up",
+      "builtin": false,
+      "conditions": {
+        "thumb_close": false,
+        "index_up": true,
+        "middle_up": true,
+        "ring_up": true,
+        "pinky_up": false
+      },
+      "command": "vol_up"
+    }
+  ]
+}
